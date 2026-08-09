@@ -48,6 +48,11 @@ L'informatique comme partenariat, pas remplacement (Licklider, 1960).
 - **La sobriété est un design.** Pas de marketing dramatique, pas de badges à la chaîne. Le code parle.
 - **Connaissance = accès, pas stockage.** Les modèles ne grossissent pas avec ce qu'ils savent ; ils consultent le monde et distillent des règles.
 
+## Soutenir
+
+Si ce que je construis vous sert, un café (ou un peu de solana) est bienvenu :
+[`payrequest.me/lvs0`](https://payrequest.me/lvs0)
+
 ---
 
 <div align="center">
